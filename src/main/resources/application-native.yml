@@ -1,0 +1,8 @@
+# Local development: read YAML from src/main/resources/configurations
+# Run with: --spring.profiles.active=native
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          enabled: false
